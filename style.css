@@ -1,0 +1,361 @@
+@import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-color: #0b0b0b;
+}
+.container {
+  width: 100%;
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("bg.jpg");
+}
+.nav {
+  padding: 20px 150px;
+  display: flex;
+  justify-content: space-between;
+}
+.logo img {
+  width: 150px;
+}
+.languages {
+  border: 0.5px solid white;
+  padding: 5px 20px;
+  border-radius: 5px;
+  font-size: 15px;
+  background-color: transparent;
+  color: white;
+  font-weight: bold;
+}
+.languages option {
+  color: black;
+}
+.login {
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  padding: 8px 20px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.hero {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.hero h1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+.hero h3 {
+  font-size: 20px;
+  margin-top: 30px;
+}
+.hero p {
+  font-size: 20px;
+  margin-top: 30px;
+}
+.email-address {
+  display: flex;
+  margin-top: 20px;
+}
+.email-address input {
+  border: 0.5px solid white;
+  padding: 5px 20px;
+  border-radius: 5px;
+  font-size: 15px;
+  background-color: transparent;
+  text-align: left;
+  font-size: 25px;
+  color: white;
+  margin-bottom: 20px;
+}
+.email-address button {
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  padding: 8px 20px;
+  font-size: 25px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.trending-section {
+  width: 80%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.trending-section p {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 530;
+}
+.cards {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}
+.card {
+  position: relative;
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.08);
+}
+.card img {
+  object-fit: cover;
+  width: 180px;
+  height: 260px;
+  border-radius: 10px;
+}
+.rank {
+  position: absolute;
+  bottom: 0;
+  left: -30px;
+  z-index: 10;
+  font-size: 120px;
+  font-weight: 900;
+  color: black;
+  -webkit-text-stroke: 2px white;
+}
+.more-reasons {
+  width: 80%;
+  margin: auto;
+  margin-top: 40px;
+}
+.more-reasons p {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 530;
+}
+.grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.grid::-webkit-scrollbar {
+  display: none;
+}
+
+.features {
+  min-height: 350px;
+  width: 320px;
+  padding: 20px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #1f2456 0%, #1a183f 45%, #220d1f 100%);
+}
+.features h2 {
+  font-size: 30px;
+  color: white;
+  font-weight: 600;
+}
+.features p {
+  font-size: 15px;
+  color: #b3b3b3;
+  margin-top: 20px;
+}
+.faq {
+  width: 80%;
+  margin: 50px auto;
+}
+.faq h2 {
+  font-size: 20px;
+  color: white;
+}
+.faq-box {
+  margin-top: 20px;
+  border: none;
+  padding: 10px;
+  background-color: rgba(128, 128, 128, 0.447);
+  color: white;
+  font-size: 25px;
+}
+.last-section {
+  margin: auto;
+  width: 80%;
+}
+.last-section .address-txt {
+  margin-top: 50px;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+.footer-address {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+footer {
+  margin: auto;
+  width: 80%;
+  color: grey;
+}
+footer a {
+  color: grey;
+}
+.footer-grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+.grid-1 ul li {
+  list-style: none;
+}
+.language-select {
+  margin-top: 90px;
+}
+.Netflix-india {
+  margin-top: 50px;
+}
+.recaptcha {
+  margin-top: 50px;
+  margin-bottom: 100px;
+}
+
+
+@media screen and (max-width: 768px){
+
+    /* Navbar */
+
+    .nav{
+        padding:20px;
+    }
+
+    .logo img{
+        width:100px;
+    }
+
+    .languages{
+        padding:5px 10px;
+        font-size:12px;
+    }
+
+    .login{
+        padding:5px 12px;
+        font-size:12px;
+    }
+
+    /* Hero */
+
+    .hero{
+        padding:0 20px;
+        margin-top:60px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero h3{
+        font-size:18px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    /* Email Box */
+
+    .email-address{
+        flex-direction:column;
+        width:100%;
+        align-items:center;
+    }
+
+    .email-address input{
+        width:100%;
+        max-width:400px;
+        font-size:16px;
+        height:55px;
+    }
+
+    .email-address button{
+        width:100%;
+        max-width:400px;
+        margin-left:0;
+        font-size:20px;
+    }
+
+    /* Trending */
+
+    .trending-section{
+        width:95%;
+    }
+
+    .card img{
+        width:140px;
+        height:210px;
+    }
+
+    .rank{
+        font-size:90px;
+        left:-20px;
+    }
+
+    /* More Reasons */
+
+    .more-reasons{
+        width:95%;
+    }
+
+    .grid{
+        flex-direction:column;
+        overflow:visible;
+    }
+
+    .features{
+        width:100%;
+        min-height:220px;
+    }
+
+    .features h2{
+        font-size:22px;
+    }
+
+    /* FAQ */
+
+    .faq{
+        width:95%;
+    }
+
+    .faq-box{
+        font-size:18px;
+        padding:20px;
+    }
+
+    /* Footer */
+
+    footer{
+        width:95%;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
